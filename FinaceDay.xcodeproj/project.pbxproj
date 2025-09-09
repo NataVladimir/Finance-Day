@@ -6,6 +6,37 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		41ABE4FF2E5D2C5000FF516E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 41ABE4FB2E5D2C5000FF516E /* Assets.xcassets */; };
+		41ABE5002E5D2C5000FF516E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE4FC2E5D2C5000FF516E /* ContentView.swift */; };
+		41ABE5012E5D2C5000FF516E /* FinaceDayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE4FD2E5D2C5000FF516E /* FinaceDayApp.swift */; };
+		41ABE5122E5D305500FF516E /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE5112E5D304D00FF516E /* AppCoordinator.swift */; };
+		41ABE5162E5D324300FF516E /* RootTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE5152E5D324300FF516E /* RootTabBarController.swift */; };
+		41ABE51D2E5D335B00FF516E /* HomePresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE5192E5D335B00FF516E /* HomePresenter.swift */; };
+		41ABE51E2E5D335B00FF516E /* HomeRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE51A2E5D335B00FF516E /* HomeRouter.swift */; };
+		41ABE51F2E5D335B00FF516E /* HomeInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE5172E5D335B00FF516E /* HomeInteractor.swift */; };
+		41ABE5202E5D335B00FF516E /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE51B2E5D335B00FF516E /* HomeViewController.swift */; };
+		41ABE5212E5D335B00FF516E /* HomeWorker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE51C2E5D335B00FF516E /* HomeWorker.swift */; };
+		41ABE5222E5D335B00FF516E /* HomeModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE5182E5D335B00FF516E /* HomeModels.swift */; };
+		41ABE5242E5D349D00FF516E /* HomeFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE5232E5D349600FF516E /* HomeFactory.swift */; };
+		41ABE5262E5D395F00FF516E /* Tab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE5252E5D395E00FF516E /* Tab.swift */; };
+		41ABE5292E5D3AC900FF516E /* ModuleBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE5282E5D3ABD00FF516E /* ModuleBuilder.swift */; };
+		41ABE5322E5D431A00FF516E /* ProfileModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE52D2E5D431A00FF516E /* ProfileModels.swift */; };
+		41ABE5332E5D431A00FF516E /* ProfileRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE52F2E5D431A00FF516E /* ProfileRouter.swift */; };
+		41ABE5342E5D431A00FF516E /* ProfileWorker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE5312E5D431A00FF516E /* ProfileWorker.swift */; };
+		41ABE5352E5D431A00FF516E /* ProfileInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE52C2E5D431A00FF516E /* ProfileInteractor.swift */; };
+		41ABE5362E5D431A00FF516E /* ProfilePresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE52E2E5D431A00FF516E /* ProfilePresenter.swift */; };
+		41ABE5372E5D431A00FF516E /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE5302E5D431A00FF516E /* ProfileViewController.swift */; };
+		41ABE53E2E5D435B00FF516E /* HistoryWorker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE53D2E5D435B00FF516E /* HistoryWorker.swift */; };
+		41ABE53F2E5D435B00FF516E /* HistoryInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE5382E5D435B00FF516E /* HistoryInteractor.swift */; };
+		41ABE5402E5D435B00FF516E /* HistoryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE5392E5D435B00FF516E /* HistoryModels.swift */; };
+		41ABE5412E5D435B00FF516E /* HistoryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE53C2E5D435B00FF516E /* HistoryViewController.swift */; };
+		41ABE5422E5D435B00FF516E /* HistoryRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE53B2E5D435B00FF516E /* HistoryRouter.swift */; };
+		41ABE5432E5D435B00FF516E /* HistoryPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41ABE53A2E5D435B00FF516E /* HistoryPresenter.swift */; };
+		41B7E67A2E69D0A60074AAE3 /* HistoryFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41B7E6792E69D09E0074AAE3 /* HistoryFactory.swift */; };
+		41B7E67C2E69D7FE0074AAE3 /* ProfileFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41B7E67B2E69D7F70074AAE3 /* ProfileFactory.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		41ABE4DF2E5D2BF900FF516E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,14 +58,37 @@
 		41ABE4D12E5D2BF700FF516E /* FinaceDay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FinaceDay.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		41ABE4DE2E5D2BF900FF516E /* FinaceDayTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinaceDayTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		41ABE4E82E5D2BF900FF516E /* FinaceDayUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinaceDayUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		41ABE4FB2E5D2C5000FF516E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		41ABE4FC2E5D2C5000FF516E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		41ABE4FD2E5D2C5000FF516E /* FinaceDayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinaceDayApp.swift; sourceTree = "<group>"; };
+		41ABE5112E5D304D00FF516E /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		41ABE5152E5D324300FF516E /* RootTabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabBarController.swift; sourceTree = "<group>"; };
+		41ABE5172E5D335B00FF516E /* HomeInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeInteractor.swift; sourceTree = "<group>"; };
+		41ABE5182E5D335B00FF516E /* HomeModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeModels.swift; sourceTree = "<group>"; };
+		41ABE5192E5D335B00FF516E /* HomePresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePresenter.swift; sourceTree = "<group>"; };
+		41ABE51A2E5D335B00FF516E /* HomeRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeRouter.swift; sourceTree = "<group>"; };
+		41ABE51B2E5D335B00FF516E /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		41ABE51C2E5D335B00FF516E /* HomeWorker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeWorker.swift; sourceTree = "<group>"; };
+		41ABE5232E5D349600FF516E /* HomeFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeFactory.swift; sourceTree = "<group>"; };
+		41ABE5252E5D395E00FF516E /* Tab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tab.swift; sourceTree = "<group>"; };
+		41ABE5282E5D3ABD00FF516E /* ModuleBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleBuilder.swift; sourceTree = "<group>"; };
+		41ABE52C2E5D431A00FF516E /* ProfileInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileInteractor.swift; sourceTree = "<group>"; };
+		41ABE52D2E5D431A00FF516E /* ProfileModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileModels.swift; sourceTree = "<group>"; };
+		41ABE52E2E5D431A00FF516E /* ProfilePresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfilePresenter.swift; sourceTree = "<group>"; };
+		41ABE52F2E5D431A00FF516E /* ProfileRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileRouter.swift; sourceTree = "<group>"; };
+		41ABE5302E5D431A00FF516E /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
+		41ABE5312E5D431A00FF516E /* ProfileWorker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileWorker.swift; sourceTree = "<group>"; };
+		41ABE5382E5D435B00FF516E /* HistoryInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryInteractor.swift; sourceTree = "<group>"; };
+		41ABE5392E5D435B00FF516E /* HistoryModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryModels.swift; sourceTree = "<group>"; };
+		41ABE53A2E5D435B00FF516E /* HistoryPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryPresenter.swift; sourceTree = "<group>"; };
+		41ABE53B2E5D435B00FF516E /* HistoryRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryRouter.swift; sourceTree = "<group>"; };
+		41ABE53C2E5D435B00FF516E /* HistoryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryViewController.swift; sourceTree = "<group>"; };
+		41ABE53D2E5D435B00FF516E /* HistoryWorker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryWorker.swift; sourceTree = "<group>"; };
+		41B7E6792E69D09E0074AAE3 /* HistoryFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryFactory.swift; sourceTree = "<group>"; };
+		41B7E67B2E69D7F70074AAE3 /* ProfileFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileFactory.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		41ABE4D32E5D2BF700FF516E /* FinaceDay */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = FinaceDay;
-			sourceTree = "<group>";
-		};
 		41ABE4E12E5D2BF900FF516E /* FinaceDayTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = FinaceDayTests;
@@ -75,7 +129,7 @@
 		41ABE4C82E5D2BF700FF516E = {
 			isa = PBXGroup;
 			children = (
-				41ABE4D32E5D2BF700FF516E /* FinaceDay */,
+				41ABE4FE2E5D2C5000FF516E /* FinaceDay */,
 				41ABE4E12E5D2BF900FF516E /* FinaceDayTests */,
 				41ABE4EB2E5D2BF900FF516E /* FinaceDayUITests */,
 				41ABE4D22E5D2BF700FF516E /* Products */,
@@ -92,6 +146,169 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		41ABE4FE2E5D2C5000FF516E /* FinaceDay */ = {
+			isa = PBXGroup;
+			children = (
+				41ABE5102E5D304600FF516E /* Navigation */,
+				41ABE5022E5D2C5700FF516E /* App */,
+				41ABE5032E5D2CC800FF516E /* Core */,
+				41ABE5042E5D2CD400FF516E /* Features */,
+				41ABE5052E5D2CF900FF516E /* SharedUI */,
+				41ABE4FC2E5D2C5000FF516E /* ContentView.swift */,
+			);
+			path = FinaceDay;
+			sourceTree = "<group>";
+		};
+		41ABE5022E5D2C5700FF516E /* App */ = {
+			isa = PBXGroup;
+			children = (
+				41ABE5062E5D2D1E00FF516E /* Application */,
+				41ABE5072E5D2D4400FF516E /* Config */,
+				41ABE5082E5D2D4D00FF516E /* Resources */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		41ABE5032E5D2CC800FF516E /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				41ABE50C2E5D2DB300FF516E /* Networking */,
+				41ABE50B2E5D2DA100FF516E /* Percistence */,
+				41ABE50A2E5D2D9800FF516E /* Services */,
+				41ABE5092E5D2D8D00FF516E /* Utils */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		41ABE5042E5D2CD400FF516E /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				41ABE52B2E5D42DE00FF516E /* Profile */,
+				41ABE52A2E5D42D700FF516E /* List */,
+				41ABE50D2E5D2DCA00FF516E /* Home */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		41ABE5052E5D2CF900FF516E /* SharedUI */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = SharedUI;
+			sourceTree = "<group>";
+		};
+		41ABE5062E5D2D1E00FF516E /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				41ABE4FD2E5D2C5000FF516E /* FinaceDayApp.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		41ABE5072E5D2D4400FF516E /* Config */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		41ABE5082E5D2D4D00FF516E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				41ABE4FB2E5D2C5000FF516E /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		41ABE5092E5D2D8D00FF516E /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		41ABE50A2E5D2D9800FF516E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		41ABE50B2E5D2DA100FF516E /* Percistence */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Percistence;
+			sourceTree = "<group>";
+		};
+		41ABE50C2E5D2DB300FF516E /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		41ABE50D2E5D2DCA00FF516E /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				41ABE5232E5D349600FF516E /* HomeFactory.swift */,
+				41ABE5172E5D335B00FF516E /* HomeInteractor.swift */,
+				41ABE5182E5D335B00FF516E /* HomeModels.swift */,
+				41ABE5192E5D335B00FF516E /* HomePresenter.swift */,
+				41ABE51A2E5D335B00FF516E /* HomeRouter.swift */,
+				41ABE51B2E5D335B00FF516E /* HomeViewController.swift */,
+				41ABE51C2E5D335B00FF516E /* HomeWorker.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		41ABE5102E5D304600FF516E /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				41ABE5272E5D3AAB00FF516E /* Builders */,
+				41ABE5252E5D395E00FF516E /* Tab.swift */,
+				41ABE5112E5D304D00FF516E /* AppCoordinator.swift */,
+				41ABE5152E5D324300FF516E /* RootTabBarController.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		41ABE5272E5D3AAB00FF516E /* Builders */ = {
+			isa = PBXGroup;
+			children = (
+				41ABE5282E5D3ABD00FF516E /* ModuleBuilder.swift */,
+			);
+			path = Builders;
+			sourceTree = "<group>";
+		};
+		41ABE52A2E5D42D700FF516E /* List */ = {
+			isa = PBXGroup;
+			children = (
+				41B7E6792E69D09E0074AAE3 /* HistoryFactory.swift */,
+				41ABE5382E5D435B00FF516E /* HistoryInteractor.swift */,
+				41ABE5392E5D435B00FF516E /* HistoryModels.swift */,
+				41ABE53A2E5D435B00FF516E /* HistoryPresenter.swift */,
+				41ABE53B2E5D435B00FF516E /* HistoryRouter.swift */,
+				41ABE53C2E5D435B00FF516E /* HistoryViewController.swift */,
+				41ABE53D2E5D435B00FF516E /* HistoryWorker.swift */,
+			);
+			path = List;
+			sourceTree = "<group>";
+		};
+		41ABE52B2E5D42DE00FF516E /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				41B7E67B2E69D7F70074AAE3 /* ProfileFactory.swift */,
+				41ABE52C2E5D431A00FF516E /* ProfileInteractor.swift */,
+				41ABE52D2E5D431A00FF516E /* ProfileModels.swift */,
+				41ABE52E2E5D431A00FF516E /* ProfilePresenter.swift */,
+				41ABE52F2E5D431A00FF516E /* ProfileRouter.swift */,
+				41ABE5302E5D431A00FF516E /* ProfileViewController.swift */,
+				41ABE5312E5D431A00FF516E /* ProfileWorker.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -106,9 +323,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				41ABE4D32E5D2BF700FF516E /* FinaceDay */,
 			);
 			name = FinaceDay;
 			packageProductDependencies = (
@@ -212,6 +426,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				41ABE4FF2E5D2C5000FF516E /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -236,6 +451,33 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				41ABE5322E5D431A00FF516E /* ProfileModels.swift in Sources */,
+				41B7E67C2E69D7FE0074AAE3 /* ProfileFactory.swift in Sources */,
+				41ABE5332E5D431A00FF516E /* ProfileRouter.swift in Sources */,
+				41ABE5342E5D431A00FF516E /* ProfileWorker.swift in Sources */,
+				41ABE5352E5D431A00FF516E /* ProfileInteractor.swift in Sources */,
+				41ABE53E2E5D435B00FF516E /* HistoryWorker.swift in Sources */,
+				41ABE53F2E5D435B00FF516E /* HistoryInteractor.swift in Sources */,
+				41ABE5402E5D435B00FF516E /* HistoryModels.swift in Sources */,
+				41B7E67A2E69D0A60074AAE3 /* HistoryFactory.swift in Sources */,
+				41ABE5412E5D435B00FF516E /* HistoryViewController.swift in Sources */,
+				41ABE5422E5D435B00FF516E /* HistoryRouter.swift in Sources */,
+				41ABE5432E5D435B00FF516E /* HistoryPresenter.swift in Sources */,
+				41ABE5362E5D431A00FF516E /* ProfilePresenter.swift in Sources */,
+				41ABE5372E5D431A00FF516E /* ProfileViewController.swift in Sources */,
+				41ABE5122E5D305500FF516E /* AppCoordinator.swift in Sources */,
+				41ABE5292E5D3AC900FF516E /* ModuleBuilder.swift in Sources */,
+				41ABE5242E5D349D00FF516E /* HomeFactory.swift in Sources */,
+				41ABE5162E5D324300FF516E /* RootTabBarController.swift in Sources */,
+				41ABE5262E5D395F00FF516E /* Tab.swift in Sources */,
+				41ABE5002E5D2C5000FF516E /* ContentView.swift in Sources */,
+				41ABE5012E5D2C5000FF516E /* FinaceDayApp.swift in Sources */,
+				41ABE51D2E5D335B00FF516E /* HomePresenter.swift in Sources */,
+				41ABE51E2E5D335B00FF516E /* HomeRouter.swift in Sources */,
+				41ABE51F2E5D335B00FF516E /* HomeInteractor.swift in Sources */,
+				41ABE5202E5D335B00FF516E /* HomeViewController.swift in Sources */,
+				41ABE5212E5D335B00FF516E /* HomeWorker.swift in Sources */,
+				41ABE5222E5D335B00FF516E /* HomeModels.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

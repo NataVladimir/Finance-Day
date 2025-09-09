@@ -7,6 +7,14 @@
 
 import SwiftUI
 
+struct UIKitHostView: UIViewControllerRepresentable {
+    func makeUIViewController(context: Context) -> UIViewController {
+        AppCoordinator().start()
+    }
+    
+    func updateUIViewController(_ uiViewController: UIViewController, context: Context) { }
+}
+
 struct ContentView: View {
     var body: some View {
         VStack {

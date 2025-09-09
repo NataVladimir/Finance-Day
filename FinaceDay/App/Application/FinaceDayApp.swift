@@ -11,7 +11,8 @@ import SwiftUI
 struct FinaceDayApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            UIKitHostView()
+                .ignoresSafeArea()
         }
     }
 }
